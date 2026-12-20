@@ -1,8 +1,7 @@
 # PixelHop
 
-A Mario-style 2D platformer **for Apple Watch**, with an online global leaderboard.
+A retro 2D platformer built **for Apple Watch**, with an online global leaderboard. Four levels, one-finger controls, 60 fps, and it plays offline.
 
-> Built for the wrist. Single-finger controls. 60fps. Offline-first.
 
 ![watchOS 11+](https://img.shields.io/badge/watchOS-11%2B-blue)
 ![Swift 6](https://img.shields.io/badge/Swift-6-orange)
@@ -18,7 +17,7 @@ A Mario-style 2D platformer **for Apple Watch**, with an online global leaderboa
 
   <p align="center"><img src="docs/screenshots/01-onboarding.png" width="220" alt="PixelHop onboarding screen"/></p>
 
-- ⏳ **Physical-watch sideload** is yours to do — open `apps/watch/PixelHop.xcodeproj`, sign with your free Apple ID under Signing & Capabilities, then run on a paired watch (`⌘R`).
+- **Run on a real watch:** open `apps/watch/PixelHop.xcodeproj`, sign with a free Apple ID under Signing & Capabilities, and run on a paired watch (`⌘R`).
 
 ## What's in the box
 
